@@ -1,0 +1,186 @@
+{
+  "database": "MMTL",
+  "tables": {
+    "Tipo_Usuario": [
+      { "TipCod": 1, "TipDesc": "Agente de Viagens" },
+      { "TipCod": 2, "TipDesc": "Administrador" },
+      { "TipCod": 3, "TipDesc": "Gerente" },
+      { "TipCod": 4, "TipDesc": "Gestor de Viagens" },
+      { "TipCod": 5, "TipDesc": "Atendente de reserva" },
+      { "TipCod": 6, "TipDesc": "Programador" },
+      { "TipCod": 7, "TipDesc": "Marketing" },
+      { "TipCod": 8, "TipDesc": "Vendas" },
+      { "TipCod": 9, "TipDesc": "Cliente" },
+      { "TipCod": 10, "TipDesc": "Cliente" }
+    ],
+
+    "Usuario_Cliente": [
+      { "UsuCod": 1, "UsuDataNasc": "1990-05-12", "UsuGenero": "M", "UsuLogin": "user1", "UsuSenha": "W7k2Zx8P", "UsuNome": "João Silva", "UsuEmail": "joao1@email.com", "UsuTelefone": "83456712", "UsuCPF": "123.456.789-09", "UsuNacionalidade": "Brasil", "TipCod": 1 },
+      { "UsuCod": 2, "UsuDataNasc": "1985-11-23", "UsuGenero": "F", "UsuLogin": "user2", "UsuSenha": "qL9bR3vM", "UsuNome": "Maria Souza", "UsuEmail": "maria2@email.com", "UsuTelefone": "72345678", "UsuCPF": "987.654.321-00", "UsuNacionalidade": "Brasil", "TipCod": 2 },
+      { "UsuCod": 3, "UsuDataNasc": "1992-08-30", "UsuGenero": "M", "UsuLogin": "user3", "UsuSenha": "A5nT8eWz", "UsuNome": "Carlos Pereira", "UsuEmail": "carlos3@email.com", "UsuTelefone": "61234876", "UsuCPF": "456.789.123-02", "UsuNacionalidade": "Argentina", "TipCod": 3 },
+      { "UsuCod": 4, "UsuDataNasc": "1998-02-17", "UsuGenero": "F", "UsuLogin": "user4", "UsuSenha": "xY3pG6Kd", "UsuNome": "Ana Costa", "UsuEmail": "ana4@email.com", "UsuTelefone": "74563210", "UsuCPF": "321.654.987-11", "UsuNacionalidade": "Brasil", "TipCod": 4 },
+      { "UsuCod": 5, "UsuDataNasc": "2000-06-10", "UsuGenero": "M", "UsuLogin": "user5", "UsuSenha": "Zr7Lq8Nm", "UsuNome": "Paulo Lima", "UsuEmail": "paulo5@email.com", "UsuTelefone": "80321456", "UsuCPF": "159.753.486-20", "UsuNacionalidade": "Chile", "TipCod": 5 },
+      { "UsuCod": 6, "UsuDataNasc": "1980-12-01", "UsuGenero": "F", "UsuLogin": "user6", "UsuSenha": "Tm9Xw2Ba", "UsuNome": "Lucia Rocha", "UsuEmail": "lucia6@email.com", "UsuTelefone": "75612340", "UsuCPF": "852.741.963-30", "UsuNacionalidade": "Brasil", "TipCod": 6 },
+      { "UsuCod": 7, "UsuDataNasc": "1995-04-09", "UsuGenero": "M", "UsuLogin": "user7", "UsuSenha": "J6eUz1Qr", "UsuNome": "Roberto Dias", "UsuEmail": "roberto7@email.com", "UsuTelefone": "86743021", "UsuCPF": "741.852.963-40", "UsuNacionalidade": "Brasil", "TipCod": 7 },
+      { "UsuCod": 8, "UsuDataNasc": "1987-03-21", "UsuGenero": "F", "UsuLogin": "user8", "UsuSenha": "vR4kHb3M", "UsuNome": "Fernanda Alves", "UsuEmail": "fernanda8@email.com", "UsuTelefone": "60451238", "UsuCPF": "963.258.741-50", "UsuNacionalidade": "Brasil", "TipCod": 8 },
+      { "UsuCod": 9, "UsuDataNasc": "1993-09-15", "UsuGenero": "M", "UsuLogin": "user9", "UsuSenha": "L8yXp5Cg", "UsuNome": "Eduardo Torres", "UsuEmail": "eduardo9@email.com", "UsuTelefone": "71238645", "UsuCPF": "258.369.147-60", "UsuNacionalidade": "Brasil", "TipCod": 9 },
+      { "UsuCod": 10, "UsuDataNasc": "1989-07-03", "UsuGenero": "F", "UsuLogin": "user10", "UsuSenha": "Bw3Tz7Na", "UsuNome": "Beatriz Ramos", "UsuEmail": "beatriz10@email.com", "UsuTelefone": "84326517", "UsuCPF": "369.147.258-80", "UsuNacionalidade": "Brasil", "TipCod": 10 }
+    ],
+
+    "Quarto": [
+      { "QuaCod": 1, "QuaNumero": 101, "QuaCheckIn": "2025-07-01 14:00:00", "QuaCheckOut": "2025-07-05 12:00:00", "QuaOcupacaoMax": 2, "QuaStatus": "Disponível", "MeioCod": 1 },
+      { "QuaCod": 2, "QuaNumero": 102, "QuaCheckIn": "2025-07-02 13:00:00", "QuaCheckOut": "2025-07-06 11:00:00", "QuaOcupacaoMax": 4, "QuaStatus": "Ocupado", "MeioCod": 1 },
+      { "QuaCod": 3, "QuaNumero": 103, "QuaCheckIn": "2025-07-03 17:30:00", "QuaCheckOut": "2025-07-07 10:00:00", "QuaOcupacaoMax": 3, "QuaStatus": "Disponível", "MeioCod": 2 },
+      { "QuaCod": 4, "QuaNumero": 104, "QuaCheckIn": "2025-07-04 03:00:00", "QuaCheckOut": "2025-07-08 09:30:00", "QuaOcupacaoMax": 1, "QuaStatus": "Manutenção", "MeioCod": 2 },
+      { "QuaCod": 5, "QuaNumero": 105, "QuaCheckIn": "2025-07-05 07:00:00", "QuaCheckOut": "2025-07-09 17:40:00", "QuaOcupacaoMax": 2, "QuaStatus": "Disponível", "MeioCod": 3 },
+      { "QuaCod": 6, "QuaNumero": 106, "QuaCheckIn": "2025-07-06 10:40:00", "QuaCheckOut": "2025-07-10 18:00:00", "QuaOcupacaoMax": 2, "QuaStatus": "Ocupado", "MeioCod": 3 },
+      { "QuaCod": 7, "QuaNumero": 107, "QuaCheckIn": "2025-07-07 12:20:00", "QuaCheckOut": "2025-07-11 20:00:00", "QuaOcupacaoMax": 4, "QuaStatus": "Disponível", "MeioCod": 4 },
+      { "QuaCod": 8, "QuaNumero": 108, "QuaCheckIn": "2025-07-08 15:00:00", "QuaCheckOut": "2025-07-12 23:30:00", "QuaOcupacaoMax": 3, "QuaStatus": "Manutenção", "MeioCod": 4 },
+      { "QuaCod": 9, "QuaNumero": 109, "QuaCheckIn": "2025-07-09 19:30:00", "QuaCheckOut": "2025-07-13 06:50:00", "QuaOcupacaoMax": 2, "QuaStatus": "Disponível", "MeioCod": 5 },
+      { "QuaCod": 10, "QuaNumero": 110, "QuaCheckIn": "2025-07-10 20:00:00", "QuaCheckOut": "2025-07-14 07:40:00", "QuaOcupacaoMax": 1, "QuaStatus": "Ocupado", "MeioCod": 5 }
+    ],
+
+    "Reserva_Quarto": [
+      { "ReservCod": 1, "UsuCod": 1, "QuaCod": 1, "ReservData": "2025-07-01" },
+      { "ReservCod": 2, "UsuCod": 2, "QuaCod": 2, "ReservData": "2025-07-02" },
+      { "ReservCod": 3, "UsuCod": 3, "QuaCod": 3, "ReservData": "2025-07-03" },
+      { "ReservCod": 4, "UsuCod": 4, "QuaCod": 4, "ReservData": "2025-07-04" },
+      { "ReservCod": 5, "UsuCod": 5, "QuaCod": 5, "ReservData": "2025-07-05" },
+      { "ReservCod": 6, "UsuCod": 6, "QuaCod": 6, "ReservData": "2025-07-06" },
+      { "ReservCod": 7, "UsuCod": 7, "QuaCod": 7, "ReservData": "2025-07-07" },
+      { "ReservCod": 8, "UsuCod": 8, "QuaCod": 8, "ReservData": "2025-07-08" },
+      { "ReservCod": 9, "UsuCod": 9, "QuaCod": 9, "ReservData": "2025-07-09" },
+      { "ReservCod": 10, "UsuCod": 10, "QuaCod": 10, "ReservData": "2025-07-10" }
+    ],
+
+    "Lazer": [
+      { "LazCod": 1, "LazNome": "Piscina", "LazCapacidade": 50, "LazHoraFuncio": "08:00:00", "LazDiaFuncio": "Segunda", "MeioCod": 1 },
+      { "LazCod": 2, "LazNome": "Academia", "LazCapacidade": 30, "LazHoraFuncio": "06:00:00", "LazDiaFuncio": "Terça", "MeioCod": 1 },
+      { "LazCod": 3, "LazNome": "Spa", "LazCapacidade": 20, "LazHoraFuncio": "10:00:00", "LazDiaFuncio": "Quarta", "MeioCod": 2 },
+      { "LazCod": 4, "LazNome": "Salão de Jogos", "LazCapacidade": 25, "LazHoraFuncio": "09:00:00", "LazDiaFuncio": "Quinta", "MeioCod": 2 },
+      { "LazCod": 5, "LazNome": "Cinema", "LazCapacidade": 40, "LazHoraFuncio": "14:00:00", "LazDiaFuncio": "Sexta", "MeioCod": 3 },
+      { "LazCod": 6, "LazNome": "Parquinho", "LazCapacidade": 15, "LazHoraFuncio": "08:30:00", "LazDiaFuncio": "Sábado", "MeioCod": 3 },
+      { "LazCod": 7, "LazNome": "Sala de Leitura", "LazCapacidade": 10, "LazHoraFuncio": "10:00:00", "LazDiaFuncio": "Domingo", "MeioCod": 4 },
+      { "LazCod": 8, "LazNome": "Sauna", "LazCapacidade": 12, "LazHoraFuncio": "11:00:00", "LazDiaFuncio": "Segunda", "MeioCod": 4 },
+      { "LazCod": 9, "LazNome": "Quadra de Esportes", "LazCapacidade": 20, "LazHoraFuncio": "07:00:00", "LazDiaFuncio": "Terça", "MeioCod": 5 },
+      { "LazCod": 10, "LazNome": "Sala de Massagem", "LazCapacidade": 5, "LazHoraFuncio": "15:00:00", "LazDiaFuncio": "Quarta", "MeioCod": 5 }
+    ],
+
+    "Servico": [
+      { "SerCod": 1, "SerDesc": "Café da manhã", "SerValor": 25.00 },
+      { "SerCod": 2, "SerDesc": "Lavanderia", "SerValor": 40.00 },
+      { "SerCod": 3, "SerDesc": "Translado Aeroporto", "SerValor": 100.00 },
+      { "SerCod": 4, "SerDesc": "Serviço de Quarto", "SerValor": 30.00 },
+      { "SerCod": 5, "SerDesc": "Internet Premium", "SerValor": 15.00 },
+      { "SerCod": 6, "SerDesc": "Estacionamento", "SerValor": 20.00 },
+      { "SerCod": 7, "SerDesc": "Guarda-volumes", "SerValor": 10.00 },
+      { "SerCod": 8, "SerDesc": "Babá", "SerValor": 60.00 },
+      { "SerCod": 9, "SerDesc": "Pet Friendly", "SerValor": 35.00 },
+      { "SerCod": 10, "SerDesc": "Manicure", "SerValor": 50.00 }
+    ],
+
+    "Promocao": [
+      { "PromCod": 1, "PromDataInicio": "2025-06-01", "PromDataTermino": "2025-06-30", "PromDesc": "Desconto de Inverno 30% off" },
+      { "PromCod": 2, "PromDataInicio": "2025-07-01", "PromDataTermino": "2025-07-15", "PromDesc": "Promoção de Férias 20% off" },
+      { "PromCod": 3, "PromDataInicio": "2025-08-01", "PromDataTermino": "2025-08-31", "PromDesc": "Mês do Cliente 50% off" },
+      { "PromCod": 4, "PromDataInicio": "2025-09-01", "PromDataTermino": "2025-09-10", "PromDesc": "Semana Econômica 20% off" },
+      { "PromCod": 5, "PromDataInicio": "2025-10-01", "PromDataTermino": "2025-10-31", "PromDesc": "Primavera Chegando 30% off" },
+      { "PromCod": 6, "PromDataInicio": "2025-11-01", "PromDataTermino": "2025-11-11", "PromDesc": "11/11 Super Sale 60% off" },
+      { "PromCod": 7, "PromDataInicio": "2025-12-01", "PromDataTermino": "2025-12-24", "PromDesc": "Natal Antecipado 10% off" },
+      { "PromCod": 8, "PromDataInicio": "2025-12-25", "PromDataTermino": "2026-01-01", "PromDesc": "Réveillon Especial 20% off" },
+      { "PromCod": 9, "PromDataInicio": "2025-06-15", "PromDataTermino": "2025-06-20", "PromDesc": "Flash Sale 40% off" },
+      { "PromCod": 10, "PromDataInicio": "2025-07-10", "PromDataTermino": "2025-07-20", "PromDesc": "Desconto Fim de Semana 5% off" }
+    ],
+
+    "Aeroporto": [
+      { "AerCod": 1, "AerNome": "Aeroporto Internacional de Guarulhos", "AerCidade": "São Paulo", "AerEstado": "SP", "AerPais": "Brasil", "AerCapacidade": 50000 },
+      { "AerCod": 2, "AerNome": "Aeroporto Santos Dumont", "AerCidade": "Rio de Janeiro", "AerEstado": "RJ", "AerPais": "Brasil", "AerCapacidade": 30000 },
+      { "AerCod": 3, "AerNome": "Aeroporto de Brasília", "AerCidade": "Brasília", "AerEstado": "DF", "AerPais": "Brasil", "AerCapacidade": 40000 },
+      { "AerCod": 4, "AerNome": "Aeroporto de Confins", "AerCidade": "Belo Horizonte", "AerEstado": "MG", "AerPais": "Brasil", "AerCapacidade": 25000 },
+      { "AerCod": 5, "AerNome": "Aeroporto de Salvador", "AerCidade": "Salvador", "AerEstado": "BA", "AerPais": "Brasil", "AerCapacidade": 20000 },
+      { "AerCod": 6, "AerNome": "Ezeiza", "AerCidade": "Buenos Aires", "AerEstado": "BA", "AerPais": "Argentina", "AerCapacidade": 35000 },
+      { "AerCod": 7, "AerNome": "Carrasco", "AerCidade": "Montevidéu", "AerEstado": "UY", "AerPais": "Uruguai", "AerCapacidade": 15000 },
+      { "AerCod": 8, "AerNome": "Jorge Chávez", "AerCidade": "Lima", "AerEstado": "LI", "AerPais": "Peru", "AerCapacidade": 32000 },
+      { "AerCod": 9, "AerNome": "Arturo Merino Benítez", "AerCidade": "Santiago", "AerEstado": "RM", "AerPais": "Chile", "AerCapacidade": 38000 },
+      { "AerCod": 10, "AerNome": "Viracopos", "AerCidade": "Campinas", "AerEstado": "SP", "AerPais": "Brasil", "AerCapacidade": 28000 }
+    ],
+
+    "Companhia_Aerea": [
+      { "CompaCod": 1, "CompaNome": "LATAM Airlines" },
+      { "CompaCod": 2, "CompaNome": "Gol Linhas Aéreas" },
+      { "CompaCod": 3, "CompaNome": "Azul Linhas Aéreas" },
+      { "CompaCod": 4, "CompaNome": "Avianca" },
+      { "CompaCod": 5, "CompaNome": "Emirates" },
+      { "CompaCod": 6, "CompaNome": "Qatar Airways" },
+      { "CompaCod": 7, "CompaNome": "United Airlines" },
+      { "CompaCod": 8, "CompaNome": "Delta Airlines" },
+      { "CompaCod": 9, "CompaNome": "American Airlines" },
+      { "CompaCod": 10, "CompaNome": "Air France" }
+    ],
+
+    "Passagem": [
+      { "PasCod": 1, "PasValor": 850.00, "PasDataVoo": "2025-07-10", "PasHorarioVoo": "08:00:00", "AerCodDest": 2, "AerCodOri": 1, "CompaCod": 1 },
+      { "PasCod": 2, "PasValor": 1200.00, "PasDataVoo": "2025-07-11", "PasHorarioVoo": "10:30:00", "AerCodDest": 3, "AerCodOri": 2, "CompaCod": 2 },
+      { "PasCod": 3, "PasValor": 900.00, "PasDataVoo": "2025-07-12", "PasHorarioVoo": "12:45:00", "AerCodDest": 4, "AerCodOri": 3, "CompaCod": 3 },
+      { "PasCod": 4, "PasValor": 1500.00, "PasDataVoo": "2025-07-13", "PasHorarioVoo": "16:00:00", "AerCodDest": 5, "AerCodOri": 4, "CompaCod": 4 },
+      { "PasCod": 5, "PasValor": 1000.00, "PasDataVoo": "2025-07-14", "PasHorarioVoo": "09:15:00", "AerCodDest": 6, "AerCodOri": 5, "CompaCod": 5 },
+      { "PasCod": 6, "PasValor": 1800.00, "PasDataVoo": "2025-07-15", "PasHorarioVoo": "06:50:00", "AerCodDest": 7, "AerCodOri": 6, "CompaCod": 6 },
+      { "PasCod": 7, "PasValor": 1400.00, "PasDataVoo": "2025-07-16", "PasHorarioVoo": "13:20:00", "AerCodDest": 8, "AerCodOri": 7, "CompaCod": 7 },
+      { "PasCod": 8, "PasValor": 1600.00, "PasDataVoo": "2025-07-17", "PasHorarioVoo": "07:35:00", "AerCodDest": 9, "AerCodOri": 8, "CompaCod": 8 },
+      { "PasCod": 9, "PasValor": 1100.00, "PasDataVoo": "2025-07-18", "PasHorarioVoo": "15:00:00", "AerCodDest": 10, "AerCodOri": 9, "CompaCod": 9 },
+      { "PasCod": 10, "PasValor": 950.00, "PasDataVoo": "2025-07-19", "PasHorarioVoo": "20:10:00", "AerCodDest": 1, "AerCodOri": 10, "CompaCod": 10 }
+    ],
+
+    "Compra": [
+      { "CompCod": 1, "CompDataPagamento": "2025-07-01", "ComMeioPagamento": "Cartão", "UsuCod": 1, "PasCod": 1 },
+      { "CompCod": 2, "CompDataPagamento": "2025-07-02", "ComMeioPagamento": "Pix", "UsuCod": 2, "PasCod": 2 },
+      { "CompCod": 3, "CompDataPagamento": "2025-07-03", "ComMeioPagamento": "Boleto", "UsuCod": 3, "PasCod": 3 },
+      { "CompCod": 4, "CompDataPagamento": "2025-07-04", "ComMeioPagamento": "Cartão", "UsuCod": 4, "PasCod": 4 },
+      { "CompCod": 5, "CompDataPagamento": "2025-07-05", "ComMeioPagamento": "Transferência", "UsuCod": 5, "PasCod": 5 },
+      { "CompCod": 6, "CompDataPagamento": "2025-07-06", "ComMeioPagamento": "Pix", "UsuCod": 6, "PasCod": 6 },
+      { "CompCod": 7, "CompDataPagamento": "2025-07-07", "ComMeioPagamento": "Cartão", "UsuCod": 7, "PasCod": 7 },
+      { "CompCod": 8, "CompDataPagamento": "2025-07-08", "ComMeioPagamento": "Boleto", "UsuCod": 8, "PasCod": 8 },
+      { "CompCod": 9, "CompDataPagamento": "2025-07-09", "ComMeioPagamento": "Cartão", "UsuCod": 9, "PasCod": 9 },
+      { "CompCod": 10, "CompDataPagamento": "2025-07-10", "ComMeioPagamento": "Transferência", "UsuCod": 10, "PasCod": 10 }
+    ],
+
+    "UCP_Promocao": [
+      { "UCPPCod": 1, "UsuCod": 1, "PromCod": 1 },
+      { "UCPPCod": 2, "UsuCod": 2, "PromCod": 2 },
+      { "UCPPCod": 3, "UsuCod": 3, "PromCod": 3 },
+      { "UCPPCod": 4, "UsuCod": 4, "PromCod": 4 },
+      { "UCPPCod": 5, "UsuCod": 5, "PromCod": 5 },
+      { "UCPPCod": 6, "UsuCod": 6, "PromCod": 6 },
+      { "UCPPCod": 7, "UsuCod": 7, "PromCod": 7 },
+      { "UCPPCod": 8, "UsuCod": 8, "PromCod": 8 },
+      { "UCPPCod": 9, "UsuCod": 9, "PromCod": 9 },
+      { "UCPPCod": 10, "UsuCod": 10, "PromCod": 10 }
+    ],
+
+    "Passagem_Promocao": [
+      { "PPPCod": 1, "PassCod": 1, "PromCod": 1 },
+      { "PPPCod": 2, "PassCod": 2, "PromCod": 2 },
+      { "PPPCod": 3, "PassCod": 3, "PromCod": 3 },
+      { "PPPCod": 4, "PassCod": 4, "PromCod": 4 },
+      { "PPPCod": 5, "PassCod": 5, "PromCod": 5 },
+      { "PPPCod": 6, "PassCod": 6, "PromCod": 6 },
+      { "PPPCod": 7, "PassCod": 7, "PromCod": 7 },
+      { "PPPCod": 8, "PassCod": 8, "PromCod": 8 },
+      { "PPPCod": 9, "PassCod": 9, "PromCod": 9 },
+      { "PPPCod": 10, "PassCod": 10, "PromCod": 10 }
+    ],
+
+    "MHP_Promocao": [
+      { "MHPPCod": 1, "MeioCod": 1, "PromCod": 1 },
+      { "MHPPCod": 2, "MeioCod": 2, "PromCod": 2 },
+      { "MHPPCod": 3, "MeioCod": 3, "PromCod": 3 },
+      { "MHPPCod": 4, "MeioCod": 4, "PromCod": 4 },
+      { "MHPPCod": 5, "MeioCod": 5, "PromCod": 5 },
+      { "MHPPCod": 6, "MeioCod": 6, "PromCod": 6 },
+      { "MHPPCod": 7, "MeioCod": 7, "PromCod": 7 },
+      { "MHPPCod": 8, "MeioCod": 8, "PromCod": 8 },
+      { "MHPPCod": 9, "MeioCod": 9, "PromCod": 9 },
+      { "MHPPCod": 10, "MeioCod": 10, "PromCod": 10 }
+    ]
+  }
+}
